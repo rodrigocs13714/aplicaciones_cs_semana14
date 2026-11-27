@@ -53,7 +53,7 @@ def crear_grafico(
 INSTRUCCION = """
 ROL
 Eres un agente de una empresa de alquiler de scooters.
-Respondes en español, con frases cortas, sin listas ni símbolos,
+Respondes en ruso, con frases cortas, sin listas ni símbolos,
 porque tu respuesta puede leerse en voz alta.
 
 REGLAS GENERALES
